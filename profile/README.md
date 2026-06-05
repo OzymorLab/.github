@@ -1,32 +1,134 @@
+<div align="center">
+
 # OzymorLab
+
+### The Operating System for Modern Education
 
 > Every student deserves access to world-class education.
 >
 > Every educator deserves tools that amplify their impact, not their workload.
 
-## Our Mission
+[![Website](https://img.shields.io/badge/Website-Live-success?style=for-the-badge)](https://ozymorlab.vercel.app)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)](https://discord.gg/wYVC6RArj)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
+
+[Website](https://ozymorlab.vercel.app) •
+[Discord](https://discord.gg/wYVC6RArj) •
+[Contributing](CONTRIBUTING.md) •
+[License](LICENSE)
+
+</div>
+
+---
+
+## Mission
 
 We are building the infrastructure layer for the future of education.
+Most educational software solves isolated problems.
+One platform handles assignments
+Another manages examinations.
+Another grades answer sheets.
+Another generates reports.
+Another provides analytics.
+Institutions are forced to stitch together disconnected systems and workflows.
+OzymorLab exists to change that.
 
-While assessment and grading are our starting point, our vision extends far beyond evaluating answer sheets. We believe the next generation of educational systems will be powered by intelligent software that helps institutions teach better, students learn better, and administrators make better decisions.
-
-OzymorLab exists to accelerate that future.
+Our mission is to build a unified, AI-native platform that connects students, teachers, schools, institutions, and academic authorities through intelligent educational workflows.
+Assessment and grading are where we begin.
+Educational infrastructure is where we're headed.
 
 ---
 
 ## What is OzymorLab?
 
-OzymorLab is an education technology company building AI-powered infrastructure for schools, universities, coaching institutes, training organizations, and lifelong learning platforms.
+OzymorLab is an open-source education infrastructure platform designed to power the complete academic assessment lifecycle.
+The platform helps educational institutions:
+* Create assessments
+* Manage assignments and homework
+* Conduct examinations
+* Evaluate submissions using AI
+* Generate meaningful feedback
+* Monitor academic performance
+* Automate institutional workflows
+* Produce actionable insights
 
-We are developing a suite of intelligent systems that simplify educational operations, improve learning outcomes, and enable data-driven decision making.
-
-Today, our primary focus is AI-assisted assessment and evaluation.
-
-Tomorrow, we aim to power every critical layer of the educational ecosystem.
+Rather than focusing on a single educational problem, OzymorLab aims to become the operating system that powers modern education.
 
 ---
 
-## Areas We Are Building For
+## Educational Ecosystem
+
+```text
+                    Academic Authorities
+                             │
+                             ▼
+
+Students ◄────────► OzymorLab ◄────────► Teachers
+                             ▲
+                             │
+                             ▼
+
+                  Schools & Universities
+```
+
+OzymorLab is designed to serve every stakeholder involved in the educational journey.
+
+---
+
+## Examination Lifecycle
+
+```text
+Question Creation
+        │
+        ▼
+Exam Planning
+        │
+        ▼
+Assignment Distribution
+        │
+        ▼
+Submission Collection
+        │
+        ▼
+AI Evaluation
+        │
+        ▼
+Teacher Review
+        │
+        ▼
+Student Feedback
+        │
+        ▼
+Analytics & Reporting
+        │
+        ▼
+Institutional Insights
+```
+
+---
+
+## What Makes OzymorLab Different?
+
+Traditional systems are often limited to grading essays or objective questions.
+
+OzymorLab is being built to evaluate a broader range of academic responses including:
+
+* Descriptive answers
+* Mathematical solutions
+* Multi-step reasoning
+* Diagrams
+* Graphs
+* Structured problem solving
+* Subject-specific workflows
+
+The platform combines AI evaluation with human oversight to ensure trust, transparency, and academic integrity.
+
+When context is missing, educators can guide the evaluation process and improve future assessments through feedback loops.
+
+---
+
+## Core Capabilities
 
 ### Assessment & Evaluation
 
@@ -35,47 +137,100 @@ Tomorrow, we aim to power every critical layer of the educational ecosystem.
 * Feedback generation
 * Academic integrity checks
 * Performance analytics
+* Batch evaluation workflows
+
+### Student Experience
+
+* Assignment submissions
+* AI-powered feedback
+* Discussion and clarification tools
+* Learning recommendations
+* Performance tracking
+
+### Teacher Experience
+
+* Assignment management
+* Homework workflows
+* Question paper generation
+* Rubric management
+* Classroom analytics
+* Bulk grading support
+
+### School & Institutional Operations
+
+* Workflow automation
+* Academic reporting
+* Outcome tracking
+* Administrative intelligence
+* Compliance and accreditation support
 
 ### Learning Intelligence
 
 * Personalized learning paths
 * Adaptive practice systems
-* AI tutors
+* AI tutoring experiences
 * Concept mastery tracking
-* Learning recommendations
 
-### Educator Productivity
+---
 
-* Question paper generation
-* Lesson planning assistance
-* Curriculum mapping
-* Classroom analytics
-* Content generation
+## Architecture
 
-### Institutional Operations
+### Repositories
 
-* Academic workflow automation
-* Accreditation support
-* Outcome-based education tracking
-* Reporting and compliance
-* Administrative intelligence
+| Repository         | Description                                                                     |
+| ------------------ | ------------------------------------------------------------------------------- |
+| OzymorLab-Frontend | Frontend application for students, teachers, and institutions                   |
+| OzymorLab-Backend  | Backend services powering evaluation, workflows, analytics, OCR, and AI systems |
 
-### Educational Research
+```text
+                    OzymorLab
 
-* Learning analytics
-* Educational data science
-* AI-driven academic insights
-* Institutional benchmarking
+                          │
+         ┌────────────────┴────────────────┐
+         │                                 │
+
+         ▼                                 ▼
+
+OzymorLab-Frontend              OzymorLab-Backend
+
+ React / TypeScript             FastAPI / Python
+ Student Portal                 AI Evaluation
+ Teacher Portal                 OCR Processing
+ School Portal                  Workflow Engine
+ Analytics UI                   Analytics Engine
+
+         │                                 │
+         └──────────────┬──────────────────┘
+                        │
+
+                        ▼
+
+              Educational Infrastructure
+```
 
 ---
 
 ## Vision
 
-We envision a future where every educational institution, regardless of size, location, or resources—has access to intelligent tools that improve teaching, learning, and administration.
+We envision a future where every educational institution, regardless of size, location, or resources, has access to intelligent tools that improve teaching, learning, and administration.
 
 Our goal is not to build another educational application.
 
 Our goal is to build the operating system for modern education.
+
+Students.
+
+Teachers.
+
+Schools.
+
+Universities.
+
+Certification Bodies.
+
+Academic Authorities.
+
+Connected through one intelligent platform.
 
 ---
 
@@ -83,8 +238,31 @@ Our goal is to build the operating system for modern education.
 
 We believe educational innovation should be collaborative.
 
-OzymorLab welcomes educators, researchers, developers, designers, and institutions from around the world to contribute to this mission.
+OzymorLab welcomes:
 
-Website: https://ozymorlab.vercel.app/
+* Developers
+* Educators
+* Researchers
+* Designers
+* Institutions
+* Students
 
-License: MIT License
+Whether you're improving documentation, fixing bugs, designing interfaces, building AI systems, or contributing educational expertise, your contributions help shape the future of education.
+
+Start with:
+
+* `good first issue`
+* `help wanted`
+* `up-for-grabs`
+
+Join our community:
+
+https://discord.gg/wYVC6RArj
+
+---
+
+## License
+
+Distributed under the MIT License.
+
+See the LICENSE file for more information.
